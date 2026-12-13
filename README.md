@@ -20,17 +20,11 @@ Cloud breaches often start with small permission mistakes. CloudIntrusion reprod
 
 ## Attack Graphs
 
-**1. IAM policy rollback**
+![IAM policy rollback](cloud-intrusion-project%202/attack-graphs/iam_privilege_escalation_attack_path.png)
 
-![IAM policy rollback](attack-graphs/iam_privilege_escalation_attack_path.png)
+![Lambda privilege escalation](cloud-intrusion-project%202/attack-graphs/lambda_attack_path.png)
 
-**2. Lambda privilege escalation**
-
-![Lambda privilege escalation](attack-graphs/lambda_attack_path.png)
-
-**3. EC2 to S3 data access**
-
-![EC2 to S3 data access](attack-graphs/ec2_to_s3_data_access_path.png)
+![EC2 to S3 data access](cloud-intrusion-project%202/attack-graphs/ec2_to_s3_data_access_path.png)
 
 ## Detection and Defence
 
